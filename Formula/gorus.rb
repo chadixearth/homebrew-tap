@@ -1,26 +1,26 @@
 class Gorus < Formula
   desc "Fast local long-term memory for AI coding agents (MCP server + CLI)"
   homepage "https://chadixearth.github.io/gorus/"
-  version "0.1.2"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/chadixearth/gorus/releases/download/v0.1.2/gorus_0.1.2_darwin_arm64.tar.gz"
-      sha256 "8e9dae3ed2d018f5ec7d1aa73e08dfd81332b4cf7473b26e1ffcc3e852ea24b5"
+      url "https://github.com/chadixearth/gorus/releases/download/v0.2.0/gorus_0.2.0_darwin_arm64.tar.gz"
+      sha256 "e4d48c1fcef1b84c2095809d3130f676367275ea1be1809572267305cab21006"
     else
-      url "https://github.com/chadixearth/gorus/releases/download/v0.1.2/gorus_0.1.2_darwin_amd64.tar.gz"
-      sha256 "4277a4f55af78f00d392800ee22c8e517996835b941847a454bc9a74709f7a2b"
+      url "https://github.com/chadixearth/gorus/releases/download/v0.2.0/gorus_0.2.0_darwin_amd64.tar.gz"
+      sha256 "a02254c4f462466f3f17db63032aa4c82127230a6e1bf676318a722f36bea47f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chadixearth/gorus/releases/download/v0.1.2/gorus_0.1.2_linux_arm64.tar.gz"
-      sha256 "49dcba8b1ab4025447f59e58fa25552e8381992b1311a486826533c97c11e504"
+      url "https://github.com/chadixearth/gorus/releases/download/v0.2.0/gorus_0.2.0_linux_arm64.tar.gz"
+      sha256 "eb5faf3aebb8487b5585410b19b03927934df7120ba650881c57e897d80bdd5c"
     else
-      url "https://github.com/chadixearth/gorus/releases/download/v0.1.2/gorus_0.1.2_linux_amd64.tar.gz"
-      sha256 "907cbc6b543507c24366924db19ef9074f63b408097819a66a58893f0895f526"
+      url "https://github.com/chadixearth/gorus/releases/download/v0.2.0/gorus_0.2.0_linux_amd64.tar.gz"
+      sha256 "f0cd4d4e9535d695bd7af83a66e206815b1f3831bf99dd715de266ea52d5c54b"
     end
   end
 
